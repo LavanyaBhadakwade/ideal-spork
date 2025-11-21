@@ -1,0 +1,88 @@
+.navbar {
+  background-color: #141414; /* Netflix black */
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 2.3rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #e50914;
+  text-transform: uppercase;
+  font-family: Arial Black, Impact, sans-serif;
+  text-shadow: 0 0 6px rgba(229, 9, 20, 0.35);
+}
+
+
+
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  font-size: 1.1rem;
+  color: #ffffff;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.2s ease;
+}
+
+/* Netflix style underline on hover */
+.nav-link:hover {
+  color: #e50914;
+}
+
+.nav-link:hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #e50914;
+  transition: width 0.3s;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.4rem;
+  }
+
+  .navbar-links {
+    gap: 1rem;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+  }
+}
+
+.nav-user {
+  color: #fff;
+  margin-right: 1rem;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.logout-btn {
+  background: transparent;
+  border: 1px solid #e50914;
+  color: #e50914;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #e50914;
+  color: white;
+}

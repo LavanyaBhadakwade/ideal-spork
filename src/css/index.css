@@ -1,0 +1,78 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #ffffff;
+  background-color: #141414; /* Netflix black */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #141414; /* Netflix black */
+  color: #ffffff;
+}
+
+/* ROOT WRAPPER */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* LINKS */
+a {
+  font-weight: 500;
+  color: #e50914;   /* Netflix red */
+  text-decoration: none;
+}
+
+a:hover {
+  color: #f40612; /* Lighter Netflix red */
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+  color: #ffffff;
+}
+
+/* BUTTONS */
+button {
+  border: none;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #e50914; /* Netflix red */
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #f40612;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid #e50914;
+}

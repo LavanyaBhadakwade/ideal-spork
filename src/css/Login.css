@@ -1,0 +1,65 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #121212;
+}
+
+.login-card {
+  background: #1f1f1f;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-card h2 {
+  text-align: center;
+  color: white;
+}
+
+.login-card input {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2c2c2c;
+  color: white;
+}
+
+.login-card button {
+  padding: 12px;
+  background: #ff4646;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.google-btn {
+  padding: 12px;
+  text-align: center;
+  background: #4285f4;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup-text {
+  color: #bbb;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.signup-text span {
+  color: #ff4646;
+  cursor: pointer;
+}

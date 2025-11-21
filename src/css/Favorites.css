@@ -1,0 +1,40 @@
+/* PAGE WRAPPER */
+.favorites {
+  padding: 2rem 2rem;
+  color: white;
+}
+
+/* HEADER */
+.favorites h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+/* ⭐ NETFLIX-STYLE POSTER GRID */
+.favorites .movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 0fr)); 
+  /* auto-fill → keeps filling from left */
+  /* minmax prevents stretching */
+  gap: 1.5rem;
+  justify-content: start;     /* ⭐ ALWAYS LEFT-ALIGNED */
+  align-items: start;
+}
+
+/* ⭐ FIX MOVIE CARD WIDTH (stops full-width stretching) */
+.favorites .movie-card {
+  width: 180px;
+}
+
+/* EMPTY STATE */
+.favorites-empty {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #b3b3b3;
+}
+
+.favorites-empty h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
